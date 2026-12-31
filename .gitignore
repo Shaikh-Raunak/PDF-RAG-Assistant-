@@ -1,7 +1,11 @@
 .env
-data/pdfs/
-data/vector_store/
 __pycache__/
-.venv/
 *.pyc
 .ipynb_checkpoints/
+venv/
+env/
+.venv/
+chroma_db/
+vector_store/
+.DS_Store
+Thumbs.db
